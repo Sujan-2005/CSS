@@ -1,0 +1,32 @@
+/* Group 
+selecter, selecter*/
+h1,
+h2 {
+  color: blueviolet;
+}
+
+/* Child 
+parent > child*/
+.box > p {
+  color: firebrick;
+}
+
+/* Descendent
+(ancestor) (descendant)
+selector selector */
+.box li {
+  color: blue;
+}
+
+/* Chained(specific)
+selectorselector
+ */
+li.done {
+  color: green;
+}
+
+/* Multiple Combiners
+selector selectorselector */
+ul p.done {
+  font-size: 0.5rem;
+}
